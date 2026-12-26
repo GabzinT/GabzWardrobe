@@ -31,7 +31,7 @@ local use_secondary_texture = false
 
 
 local clothingsets = {
-    --{"Example Outfit", "minecraft:redstone", 1, 1, 0.5, "Custom", "folder1/fileName"},
+    --{"Example Outfit", "minecraft:redstone", 1, 1, 0.5, "Custom", "folder1.fileName"},
 }
 
 local bodyTexturable = {
