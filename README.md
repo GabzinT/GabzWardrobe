@@ -14,7 +14,7 @@ Figura minecraft mod script for swapping outfits
 ### Keep in mind that all children modelParts are also affected!
 
 ## 3. Create your outfit entries and add the image files
-<img width="856" height="98" alt="image" src="https://github.com/user-attachments/assets/acb54446-6119-4eef-af39-2055dde59181" />
+<img width="828" height="98" alt="image" src="https://github.com/user-attachments/assets/608aee64-47ee-412b-a706-365edb24c657" />
 
 #### add the files to the respective folder you defined on the entry
 
